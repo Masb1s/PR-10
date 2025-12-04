@@ -1,9 +1,10 @@
-//---------------------------------------------------------------------------
-
 #include <vcl.h>
 #pragma hdrstop
+#include "Unit1.h"
 #include <tchar.h>
+
 //---------------------------------------------------------------------------
+
 int WINAPI _tWinMain(HINSTANCE, HINSTANCE, LPTSTR, int)
 {
 	try
@@ -31,3 +32,4 @@ int WINAPI _tWinMain(HINSTANCE, HINSTANCE, LPTSTR, int)
 	return 0;
 }
 //---------------------------------------------------------------------------
+
